@@ -1,0 +1,190 @@
+[
+  {
+    "model": "library.category",
+    "pk": 1,
+    "fields": {
+      "name": "روايات"
+    }
+  },
+  {
+    "model": "library.category",
+    "pk": 2,
+    "fields": {
+      "name": "علوم"
+    }
+  },
+  {
+    "model": "library.category",
+    "pk": 3,
+    "fields": {
+      "name": "تاريخ"
+    }
+  },
+  {
+    "model": "library.category",
+    "pk": 4,
+    "fields": {
+      "name": "منوعات"
+    }
+  },
+  {
+    "model": "library.book",
+    "pk": 1,
+    "fields": {
+      "title": "الأمير الصغير",
+      "author": "أنطوان دو سانت إكزوبيري",
+      "category": 1,
+      "description": "رواية فلسفية عن الطفولة والحياة.",
+      "image": null
+    }
+  },
+  {
+    "model": "library.book",
+    "pk": 2,
+    "fields": {
+      "title": "نظرية النسبية",
+      "author": "ألبرت أينشتاين",
+      "category": 2,
+      "description": "شرح لنظرية النسبية في الفيزياء.",
+      "image": null
+    }
+  },
+  {
+    "model": "library.book",
+    "pk": 3,
+    "fields": {
+      "title": "تاريخ العالم القديم",
+      "author": "مؤلف مجهول",
+      "category": 3,
+      "description": "نظرة عامة على تاريخ العالم القديم.",
+      "image": null
+    }
+  },
+  {
+    "model": "library.book",
+    "pk": 4,
+    "fields": {
+      "title": "كتاب منوعات",
+      "author": "مؤلف متنوع",
+      "category": 4,
+      "description": "كتاب يحتوي على مواضيع متنوعة.",
+      "image": null
+    }
+  },
+  {
+    "model": "library.category",
+    "pk": 5,
+    "fields": {
+      "name": "شعر"
+    }
+  },
+  {
+    "model": "library.category",
+    "pk": 6,
+    "fields": {
+      "name": "طبخ"
+    }
+  },
+  {
+    "model": "library.category",
+    "pk": 7,
+    "fields": {
+      "name": "رياضيات"
+    }
+  },
+  {
+    "model": "library.category",
+    "pk": 8,
+    "fields": {
+      "name": "أدب عربي"
+    }
+  },
+  {
+    "model": "library.book",
+    "pk": 5,
+    "fields": {
+      "title": "ديوان المتنبي",
+      "author": "المتنبي",
+      "category": 5,
+      "description": "مجموعة من أشعار الشاعر العربي المتنبي.",
+      "image": null
+    }
+  },
+  {
+    "model": "library.book",
+    "pk": 6,
+    "fields": {
+      "title": "طبخ عربي تقليدي",
+      "author": "خبيرة الطبخ العربية",
+      "category": 6,
+      "description": "وصفات طبخ عربية تقليدية.",
+      "image": null
+    }
+  },
+  {
+    "model": "library.book",
+    "pk": 7,
+    "fields": {
+      "title": "رياضيات متقدمة",
+      "author": "د. أحمد الرياضي",
+      "category": 7,
+      "description": "دروس في الرياضيات المتقدمة.",
+      "image": null
+    }
+  },
+  {
+    "model": "library.book",
+    "pk": 8,
+    "fields": {
+      "title": "ألف ليلة وليلة",
+      "author": "مؤلف مجهول",
+      "category": 8,
+      "description": "مجموعة من القصص العربية الشهيرة.",
+      "image": null
+    }
+  },
+  {
+    "model": "library.book",
+    "pk": 9,
+    "fields": {
+      "title": "1984",
+      "author": "جورج أورويل",
+      "category": 1,
+      "description": "رواية ديستوبية عن المجتمع المراقب.",
+      "image": null
+    }
+  },
+  {
+    "model": "library.book",
+    "pk": 10,
+    "fields": {
+      "title": "فيزياء الكم",
+      "author": "ريتشارد فاينمان",
+      "category": 2,
+      "description": "شرح لمبادئ فيزياء الكم.",
+      "image": null
+    }
+  },
+  {
+    "model": "library.book",
+    "pk": 11,
+    "fields": {
+      "title": "تاريخ الإسلام",
+      "author": "د. محمد التاريخي",
+      "category": 3,
+      "description": "نظرة على تاريخ الإسلام.",
+      "image": null
+    }
+  },
+  {
+    "model": "library.book",
+    "pk": 12,
+    "fields": {
+      "title": "كيف تكون سعيدًا",
+      "author": "مؤلف نفسي",
+      "category": 4,
+      "description": "نصائح للسعادة الشخصية.",
+      "image": null
+    }
+  }
+]

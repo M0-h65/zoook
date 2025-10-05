@@ -1,0 +1,18 @@
+<h1>{{ library_name }}</h1>
+<h2>نتائج البحث</h2>
+<form method="get" action="/search/">
+    <input type="text" name="q" value="{{ query }}" placeholder="ابحث عن كتاب أو مؤلف">
+    <button type="submit">بحث</button>
+</form>
+<ul>
+    {% for book in results %}
+        <li>
+            {% if book.image %}
+                <img src="{{ book.image.url }}" alt="صورة الكتاب" width="80" height="120" />
+            {% endif %}
+            <strong>{{ book.title }}</strong> - {{ book.author }}
+        </li>
+    {% empty %}
+        <li>لا توجد نتائج</li>
+    {% endfor %}
+</ul>

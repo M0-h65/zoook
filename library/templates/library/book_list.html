@@ -1,0 +1,12 @@
+<h1>{{ library_name }}</h1>
+<h2>قائمة الكتب</h2>
+<ul>
+    {% for book in books %}
+        <li>
+            {% if book.image %}
+                <img src="{{ book.image.url }}" alt="صورة الكتاب" width="80" height="120" />
+            {% endif %}
+            <strong>{{ book.title }}</strong> - {{ book.author }}
+        </li>
+    {% endfor %}
+</ul>

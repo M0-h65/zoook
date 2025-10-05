@@ -1,0 +1,9 @@
+<h1>{{ library_name }}</h1>
+<h2>تفاصيل الكتاب</h2>
+{% if book.image %}
+	<img src="{{ book.image.url }}" alt="صورة الكتاب" width="120" height="180" />
+{% endif %}
+<p><strong>العنوان:</strong> {{ book.title }}</p>
+<p><strong>المؤلف:</strong> {{ book.author }}</p>
+<p><strong>القسم:</strong> {{ book.category.name }}</p>
+<p><strong>الوصف:</strong> {{ book.description }}</p>
